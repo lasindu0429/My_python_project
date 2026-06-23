@@ -1,0 +1,32 @@
+balance = 5000
+print("1 • Check balance")
+print("2 • Withdraw money")
+
+choice = int(input("ඔයා කරන්න ඕන දේ තෝරන්න (1 හෝ 2): "))
+
+if choice == 1:
+    print("ඔයාගේ ගිණුමේ ශේෂය රු. ", balance)
+
+elif choice == 2:
+    print("Withdraw money")
+    x = int(input("අවශ්‍ය මුදල? "))
+    
+    if x <= balance:
+        print("ගනුදෙනුව සැකසීම...")
+        balance = balance - x
+        print("ඉතිරි ශේෂය රු. ", balance)
+        
+        print("Slip එක ඕනද?")
+        print("1 • ඔව්")
+        print("2 • නැත")
+        choice2 = int(input("1 හෝ 2: "))
+        
+        if choice2 == 1:
+            print("මඳක් රැඳී සිටින්න...")
+        elif choice2 == 2:
+            print("හරි. ඔබට සුභ දවසක් වේවා!!!")
+    else:
+        print("Balance out (ප්‍රමාණවත් මුදලක් නොමැත)")
+        print("තව අවශ්‍ය රු. ", x - balance)
+else:
+    print("වැරදි තේරීමක්!")
